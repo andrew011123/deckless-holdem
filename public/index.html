@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deckless Hold'em</title>
+<meta name="description" content="No-Limit Texas Hold'em at the kitchen table with no cards or chips. Phones are the cards; the server deals.">
+<meta name="theme-color" content="#7a1328">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/big-shoulders-display/files/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="bar" id="bar"></header>
+  <div class="netbar" id="netbar" role="status" hidden></div>
+  <main id="view"></main>
+</div>
+<div class="sheet" id="sheet" hidden></div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="/shared/engine.js"></script>
+<script src="/shared/chiplogic.js"></script>
+<script src="/shared/table.js"></script>
+<script src="/chips.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
